@@ -29,7 +29,7 @@ export ANTHROPIC_API_KEY=your_anthropic_key
 
 ### Generating ANTHROPIC_API_KEY
 
-1. Go to **console.anthropic.com → API Keys**
+1. Go to **console.anthropic.com → Organization Settings → API Keys**
 2. Click **+ Create key**, give it a name, and copy it — it is only shown once
 3. You must be added to your organization's Anthropic workspace first; contact your admin if you see an access error
 
