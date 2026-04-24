@@ -60,6 +60,13 @@ python risksignal.py
 ====================================================
 ```
 
+## Workshop
+
+1. Pick 10 PRs at random from `test_prs.txt` (not the first 10)
+2. Run each through `risksignal.py`
+3. Log results in the sheet: https://docs.google.com/spreadsheets/d/16BIxTpa4Rjg1_As3X-A5mLN9wb6e5Gd0RHjnckiJNwo — PR URL, signal fired (Y/N), verdict (TP / FP / FN / TN), one-line note
+4. For any false positives or false negatives, update the signal criteria or prompt in `risksignal.py` and re-run to verify the fix
+
 ## Signal Categories
 
 | Category | Description |
