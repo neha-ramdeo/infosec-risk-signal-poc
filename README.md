@@ -18,6 +18,21 @@ export GITHUB_TOKEN=your_github_token
 export ANTHROPIC_API_KEY=your_anthropic_key
 ```
 
+### Generating GITHUB_TOKEN
+
+1. Go to **github.com → Settings → Developer settings → Personal access tokens → Tokens (classic)**
+2. Click **Generate new token (classic)**
+3. Give it a name (e.g. `risksignal`)
+4. Select the **`repo`** scope (required to read PR diffs from private repos)
+5. Click **Generate token** and copy it — it is only shown once
+6. If your org uses SSO (e.g. Upstart), click **Authorize** next to the org name after generating
+
+### Generating ANTHROPIC_API_KEY
+
+1. Go to **console.anthropic.com → API Keys**
+2. Click **+ Create key**, give it a name, and copy it — it is only shown once
+3. You must be added to your organization's Anthropic workspace first; contact your admin if you see an access error
+
 ## Run
 
 ```bash
