@@ -75,6 +75,8 @@ SIGNAL CRITERIA — only trigger if the change clearly meets one of these:
 
 7. SECURITY CONTROL REMOVED OR WEAKENED: An existing control (rate limiting, CORS policy, input validation, auth requirement) is explicitly removed or its scope is reduced.
 
+8. AI MODEL ACCESS INTRODUCED OR MODIFIED: Code adds or changes calls to AI/LLM services such as AWS Bedrock, OpenAI, Anthropic, or similar. This includes new model invocations, new Bedrock client instantiation, new prompt construction that includes user or internal data, or changes to which model is called. Do NOT signal for changes to AI infrastructure that have no data flow (e.g. purely renaming a variable).
+
 DO NOT SIGNAL FOR:
 - Adding new auth checks or security controls (this is good practice, not a risk)
 - New endpoints that clearly have auth applied
@@ -90,7 +92,7 @@ PRECISION OVER RECALL: It is better to miss a borderline case than to generate n
 Respond with JSON only. No text outside the JSON object:
 {{
   "signal": true or false,
-  "category": "one of: new_endpoint | auth_change | external_integration | sensitive_data | cryptography | secrets | infrastructure_iam | security_control_change | new_dependency | other | none",
+  "category": "one of: new_endpoint | auth_change | external_integration | sensitive_data | cryptography | secrets | infrastructure_iam | security_control_change | ai_model_access | other | none",
   "domain": "one of: AppSec | SecOps | Compliance | CorpSec | none",
   "summary": "one sentence describing what changed",
   "reason": "one sentence explaining why security engagement is needed, or empty string if no signal"

@@ -71,3 +71,4 @@ python risksignal.py
 | `cryptography` | Crypto/hashing implementation changed |
 | `infrastructure_iam` | IAM or permissions policy modified |
 | `security_control_change` | Existing control removed or weakened |
+| `ai_model_access` | New or modified calls to AI/LLM services (Bedrock, OpenAI, Anthropic, etc.) |
